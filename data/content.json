@@ -1,0 +1,589 @@
+{
+  "site": {
+    "title": "Maurice Bellanova | R A G A Z Z A C L A N",
+    "description": {
+      "it": "Portfolio artistico — scultura, performance, musica",
+      "en": "Artistic portfolio — sculpture, performance, music"
+    },
+    "defaultLang": "en",
+    "backgroundVideo": "assets/videos/ragazzaclan-bg.mp4",
+    "bannerImage": "multimedia/banner orizzontale.jpeg",
+    "socialLinks": {
+      "bandcamp": "https://ragazzaclan.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/ragazzaclan",
+      "instagram": "https://www.instagram.com/ragazzaclan/",
+      "email": "ragazzaclan@gmail.com"
+    }
+  },
+  "nav": {
+    "it": {
+      "home": "Home",
+      "cave-primitive": "Cave Primitive",
+      "sculptures": "Sculture",
+      "performance": "Performance",
+      "music": "Musica",
+      "video": "Video",
+      "essay": "Saggio"
+    },
+    "en": {
+      "home": "Home",
+      "cave-primitive": "Cave Primitive",
+      "sculptures": "Sculptures",
+      "performance": "Performance",
+      "music": "Music",
+      "video": "Video",
+      "essay": "Essay"
+    }
+  },
+  "hero": {
+    "title": "Maurice Bellanova",
+    "subtitle": "R A G A Z Z A C L A N",
+    "tagline": {
+      "it": "Artista multidisciplinare — scultura, performance, suono",
+      "en": "Multidisciplinary artist — sculpture, performance, sound"
+    }
+  },
+  "performance": {
+    "sectionTitle": {
+      "it": "Performance",
+      "en": "Performance"
+    },
+    "sectionDescription": {
+      "it": "",
+      "en": ""
+    },
+    "items": [
+      {
+        "id": "perf-sacramento",
+        "title": {
+          "it": "Sacramento",
+          "en": "Sacramento"
+        },
+        "date": "2023 - 2026",
+        "location": "",
+        "description": {
+          "it": "2023 Salotto Elettronico, Taranto\n2024 Ex Viri, Bari\n2024 Canti Magnetici, Taranto\n2024 Magica Mistica Musica, Reggio Calabria\n2024 Sottoculture, Bologna\n2024 Masseria Atipica, Bari\n2025 Cora Dance Festival, Taranto\n2025 Garage Noord, Amsterdam\n2026 Lamia Santolini, Brindisi",
+          "en": "2023 Salotto Elettronico, Taranto\n2024 Ex Viri, Bari\n2024 Canti Magnetici, Taranto\n2024 Magica Mistica Musica, Reggio Calabria\n2024 Sottoculture, Bologna\n2024 Masseria Atipica, Bari\n2025 Cora Dance Festival, Taranto\n2025 Garage Noord, Amsterdam\n2026 Lamia Santolini, Brindisi"
+        },
+        "images": [
+          "assets/images/sacramento_performance/sac1.jpeg",
+          "assets/images/sacramento_performance/sac2.jpeg",
+          "assets/images/sacramento_performance/sac3.jpeg",
+          "assets/images/sacramento_performance/sac4.jpeg",
+          "assets/images/sacramento_performance/sac5.jpeg",
+          "assets/images/sacramento_performance/sac6.jpeg",
+          "assets/images/sacramento_performance/sac7.jpeg",
+          "assets/images/sacramento_performance/sac8.jpeg",
+          "assets/images/sacramento_performance/sac9.jpeg",
+          "assets/images/sacramento_performance/sac10.jpeg",
+          "assets/images/sacramento_performance/sac11.jpeg",
+          "assets/images/sacramento_performance/sac12.jpeg",
+          "assets/images/sacramento_performance/sac13.jpeg",
+          "assets/images/sacramento_performance/sac14.jpeg",
+          "assets/images/sacramento_performance/sac15.jpeg",
+          "assets/images/sacramento_performance/sac16.jpeg",
+          "assets/images/sacramento_performance/sac17.jpeg",
+          "assets/images/sacramento_performance/sac18.jpeg"
+        ]
+      },
+      {
+        "id": "perf-bologna",
+        "title": {
+          "it": "No WiFi",
+          "en": "No WiFi"
+        },
+        "date": "",
+        "location": "Bologna",
+        "description": {
+          "it": "2023 Hidden Garage",
+          "en": "2023 Hidden Garage"
+        },
+        "images": [
+          "assets/images/bologna_performance/nowifi1.jpeg",
+          "assets/images/bologna_performance/nowifi2.jpeg",
+          "assets/images/bologna_performance/nowifi3.jpeg"
+        ]
+      }
+    ]
+  },
+  "residencies": {
+    "sectionTitle": {
+      "it": "Cave Primitive",
+      "en": "Cave Primitive"
+    },
+    "sectionDescription": {
+      "it": "Progetto artistico e culturale indipendente — residenze d'artista, produzione creativa e ricerca interdisciplinare.",
+      "en": "Independent artistic and cultural project — artist residencies, creative production and interdisciplinary research."
+    },
+    "items": [
+      {
+        "id": "cave-primitive",
+        "title": {
+          "it": "Primitivo Futuro",
+          "en": "Primitive Future"
+        },
+        "date": "2021 - 2027",
+        "location": "South Italy",
+        "description": {
+          "it": "Residenza collettiva per l'arte contemporanea\n\n2021 Museo Carlo Zauli, Faenza\n2022 Fayda.exe., Milano\n2022 Cura Festival, Grottaglie\n2022 Jean Bender•Anna Gaïotti•William Nurdin, Tolosa\n<a href=\"https://youtu.be/Qz0r_qeKkSU\" target=\"blank\" class=\"colorbari\">2022 Per praticare il non utile, Bari</a>\n2023 Post South, Grottaglie\n2023 Sleep Concert, Grottaglie\n2023 Collective Funclub, Milano\n2024 Fantasmagoria Festival, Taranto\n2024 Canti Magnetici, Taranto\n2025 Fantasma festival, Taranto\n2026 Bise Noir, Ginevra\n<p class=\"testodestra\"><a href=\"https://www.instagram.com/caveprimitive\"‎ target=\"blank\" class=\"colorbari\">https://www.instagram.com/caveprimitive</a></p>",
+          "en": "Communal residency for contemporary art\n\n2021 Museo Carlo Zauli, Faenza\n2022 Fayda.exe., Milano\n2022 Cura Festival, Grottaglie\n2022 Jean Bender•Anna Gaïotti•William Nurdin, Tolosa\n<a href=\"https://youtu.be/Qz0r_qeKkSU\" target=\"blank\" class=\"colorbari\">2022 Per praticare il non utile, Bari</a>\n2023 Post South, Grottaglie\n2023 Sleep Concert, Grottaglie\n2023 Collective Funclub, Milano\n2024 Fantasmagoria Festival, Taranto\n2024 Canti Magnetici, Taranto\n2025 Fantasma festival, Taranto\n2026 Bise Noir, Ginevra\n<p class=\"testodestra\"><p class=\"testodestra\"><a href=\"https://www.instagram.com/caveprimitive\"‎ target=\"blank\" class=\"colorbari\">https://www.instagram.com/caveprimitive</a></p>"
+        },
+        "images": [
+          "assets/images/cave-primitive/pr1.jpeg",
+          "assets/images/cave-primitive/pr2.jpeg",
+          "assets/images/cave-primitive/pr3.jpeg",
+          "assets/images/cave-primitive/pr4.jpeg",
+          "assets/images/cave-primitive/pr5.jpeg",
+          "assets/images/cave-primitive/pr6.jpeg",
+          "assets/images/cave-primitive/pr7.jpeg",
+          "assets/images/cave-primitive/pr8.jpeg",
+          "assets/images/cave-primitive/pr9.jpeg",
+          "assets/images/cave-primitive/pr10.jpeg",
+          "assets/images/cave-primitive/pr11.jpeg",
+          "assets/images/cave-primitive/pr12.jpeg",
+          "assets/images/cave-primitive/pr13.jpeg",
+          "assets/images/cave-primitive/pr14.jpeg",
+          "assets/images/cave-primitive/pr15.jpeg",
+          "assets/images/cave-primitive/IMG_4624.jpg",
+          "assets/images/cave-primitive/IMG_4627.jpg",
+          "assets/images/cave-primitive/IMG_4628.jpg",
+          "assets/images/cave-primitive/IMG_3939 2.jpg",
+          "assets/images/cave-primitive/IMG_3940 3.jpg",
+          "assets/images/cave-primitive/IMG_3941 2.jpg",
+          "assets/images/cave-primitive/IMG_3942 2.jpg",
+          "assets/images/cave-primitive/IMG_3945 2.jpg",
+          "assets/images/cave-primitive/IMG_3949 2.jpg",
+          "assets/images/cave-primitive/IMG_3950 2.jpg",
+          "assets/images/fantasmagoria/fanta6.jpg",
+          "assets/images/fantasmagoria/fanta4.jpg",
+          "assets/images/fantasmagoria/fanta2.jpeg",
+          "assets/images/cura_festival/cura1.jpeg"
+        ]
+      }
+    ]
+  },
+  "sculptures": {
+    "sectionTitle": {
+      "it": "Sculture",
+      "en": "Sculptures"
+    },
+    "sectionDescription": {
+      "it": "Opere scultoree e installazioni.",
+      "en": "Sculptural works and installations."
+    },
+    "items": [
+      {
+        "id": "scu-1795017143885",
+        "title": {
+          "it": "Archeologia dell'istinto",
+          "en": "Archeologia dell'istinto"
+        },
+        "year": "2024",
+        "materials": {
+          "it": "argilla bianca ",
+          "en": "white clay"
+        },
+        "dimensions": "",
+        "description": {
+          "it": "Realizzata a mano",
+          "en": "Handmade"
+        },
+        "images": [
+          "multimedia/sculture/WhatsApp Image 2026-11-16 at 11.41.50 (2).jpeg"
+        ]
+      },
+      {
+        "id": "scu-nuove-01",
+        "title": {
+          "it": "archi pres on for  NOI rinc ia aume capi genaume vita potap  ta vi ma è for sopra perder  stupor  dinn io he  È",
+          "en": "archi pres on for  NOI rinc ia aume capi genaume vita potap  ta vi ma è for sopra perder  stupor  dinn io he  È"
+        },
+        "year": "2025",
+        "materials": {
+          "it": "ceramica bianca cotta",
+          "en": "fired white ceramic"
+        },
+        "dimensions": "",
+        "description": {
+          "it": "Realizzata durante la performance Sacramento - Garage Noord, Amsterdam",
+          "en": "Realized during the performance Sacramento - Garage Noord, Amsterdam"
+        },
+        "images": [
+          "multimedia/sculture/WhatsApp Image 2026-11-16 at 11.41.49.jpeg",
+          "multimedia/sculture/WhatsApp Image 2026-11-16 at 11.41.50.jpeg",
+          "multimedia/sculture/WhatsApp Image 2026-11-16 at 11.41.50 (1).jpeg"
+        ]
+      },
+      {
+        "id": "scu-1794741355149",
+        "title": {
+          "it": "Futurarca",
+          "en": "Futurarca"
+        },
+        "year": "2026",
+        "materials": {
+          "it": "argilla chiara e argilla scura cotta",
+          "en": "white clay and burned dark clay"
+        },
+        "dimensions": "A3",
+        "description": {
+          "it": "Tela realizzata in ceramica serigrafata con barbottina nera",
+          "en": "Canvas made of screen-printed ceramic with black slip"
+        },
+        "images": [
+          "assets/images/scultura/2.jpg"
+        ]
+      },
+      {
+        "id": "scu-1794741410383",
+        "title": {
+          "it": "A ritual of bodies refusing to surrender",
+          "en": "A ritual of bodies refusing to surrender"
+        },
+        "year": "2026",
+        "materials": {
+          "it": "ceramica bianca e colore engobbio",
+          "en": "white ceramic and colored engobe"
+        },
+        "dimensions": "",
+        "description": {
+          "it": "Tela in ceramica disegnata con il dremel e dipinta a mano ",
+          "en": "Ceramic canvas, designed using a Dremel tool and hand-painted"
+        },
+        "images": [
+          "assets/images/scultura/5.jpg"
+        ]
+      },
+      {
+        "id": "scu-1794741381705",
+        "title": {
+          "it": "Creature in divenire",
+          "en": "Creature in divenire"
+        },
+        "year": "2026",
+        "materials": {
+          "it": "argilla bianca e cenere",
+          "en": "white clay and ash"
+        },
+        "dimensions": "",
+        "description": {
+          "it": "Realizzata a mano usando textures sperimentali e disegnata con il dremel",
+          "en": "Handcrafted using experimental textures and designed with a Dremel tool\n"
+        },
+        "images": [
+          "assets/images/scultura/3.jpg"
+        ]
+      },
+      {
+        "id": "scu-001",
+        "title": {
+          "it": "Anatomia dell'ignoto",
+          "en": "Anatomia dell'ignoto"
+        },
+        "year": "2026",
+        "materials": {
+          "it": "ceramica bianca e pannello in acciaio",
+          "en": "ceramica bianca e pannello in acciaio"
+        },
+        "dimensions": "",
+        "description": {
+          "it": "Lampada realizzata a mano su un ausilio in acciaio disegnato con saldatura a elettrodo",
+          "en": "Lampada realizzata a mano su un ausilio in acciaio disegnato con saldatura a elettrodo"
+        },
+        "images": [
+          "multimedia/sculture/exam.jpeg"
+        ]
+      },
+      {
+        "id": "scu-1794741395019",
+        "title": {
+          "it": "Sputacchiera",
+          "en": "Bolid"
+        },
+        "year": "2026",
+        "materials": {
+          "it": "argilla bianca",
+          "en": "white clay"
+        },
+        "dimensions": "",
+        "description": {
+          "it": "Realizzata a mano attraverso la tecnica a colombino",
+          "en": "Handcrafted using the coiling technique"
+        },
+        "images": [
+          "assets/images/scultura/4.jpg"
+        ]
+      }
+    ]
+  },
+  "music": {
+    "sectionTitle": {
+      "it": "Musica",
+      "en": "Music"
+    },
+    "sectionDescription": {
+      "it": "Album, live set e produzioni musicali.",
+      "en": "Albums, live sets and music productions."
+    },
+    "albums": [
+      {
+        "id": "non-primary-line",
+        "title": "Non primary-line",
+        "type": "album",
+        "year": "2026",
+        "cover": "assets/images/covers/non-primary-line.jpg",
+        "description": {
+          "it": "Non sogniamo il futuro. Ci spostiamo di realtà. Non è l'errore. È la via che il sistema non ottimizza.",
+          "en": "We don't dream the future. We shift realities. It's not the error. It's the path the system doesn't optimize."
+        },
+        "tracks": [
+          {
+            "title": "Prima del movimento",
+            "duration": "1:27"
+          },
+          {
+            "title": "Il corpo prova",
+            "duration": "1:29"
+          },
+          {
+            "title": "Errore utile",
+            "duration": "1:41"
+          },
+          {
+            "title": "Quasi ballabile",
+            "duration": "1:15"
+          },
+          {
+            "title": "Interferenza felice",
+            "duration": "1:32"
+          },
+          {
+            "title": "Non seguire",
+            "duration": "1:31"
+          },
+          {
+            "title": "Ritmo senza centro",
+            "duration": "3:40"
+          },
+          {
+            "title": "Tenere l'errore",
+            "duration": "2:07"
+          },
+          {
+            "title": "Dopo il tentativo",
+            "duration": "3:08"
+          }
+        ],
+        "bandcampUrl": "https://ragazzaclan.bandcamp.com/album/non-primary-line",
+        "soundcloudUrl": "",
+        "artist": ""
+      },
+      {
+        "id": "bubbly-creature",
+        "title": "Bubbly Creature",
+        "type": "album",
+        "year": "",
+        "cover": "multimedia/Copertine album/bubbly.jpg",
+        "description": {
+          "it": "Viaggio sonoro dentro spazi interiori frammentati, dove il confine tra realtà e allucinazione si dissolve. Le tracce si muovono tra paesaggi gelidi e pulsazioni distorte, creando un equilibrio instabile tra malinconia e aggressività.",
+          "en": ""
+        },
+        "tracks": [
+          {
+            "title": "Piango noise",
+            "duration": "3:51"
+          },
+          {
+            "title": "Morte bianca",
+            "duration": "2:47"
+          },
+          {
+            "title": "Cave texture",
+            "duration": "4:29"
+          },
+          {
+            "title": "Ghost rave",
+            "duration": "3:44"
+          },
+          {
+            "title": "Brutal",
+            "duration": "4:07"
+          },
+          {
+            "title": "Dark valley",
+            "duration": "3:47"
+          }
+        ],
+        "bandcampUrl": "https://ob-skene.bandcamp.com/album/bubbly-creature",
+        "soundcloudUrl": "",
+        "artist": ""
+      },
+      {
+        "id": "sacramento",
+        "title": "Sacramento",
+        "type": "album",
+        "year": "2023",
+        "cover": "assets/images/covers/sacramento.jpg",
+        "description": {
+          "it": "La storia va così: notarget è il rituale viscerale con ritocchi pitchati e folkclorecore - alcuni dolcissimi canti reccati nella Terra Promessa annunciano il mio personale paradiso perduto (e nella sincope del kick in Rahamani Drum puoi vedere segnali dal cielo e il risveglio improvviso che mi ha condotto fino qui-adesso).\n\nNella Valle dell’Amore, il CD-Sacramento è prodotto e imbottigliato dall’artista Greta Di Poce con resina in altorilievo",
+          "en": "The story goes like this: you grow attached to a place, a person, or an object, and that deep affection becomes a Sacrament — a kind of magic spell that blindly binds you to something."
+        },
+        "tracks": [
+          {
+            "title": "Sozwe",
+            "duration": "6:13"
+          },
+          {
+            "title": "Wism",
+            "duration": "4:12"
+          },
+          {
+            "title": "Coji",
+            "duration": "5:33"
+          },
+          {
+            "title": "Guduga",
+            "duration": "8:10"
+          },
+          {
+            "title": "Anem",
+            "duration": "4:45"
+          }
+        ],
+        "bandcampUrl": "https://ragazzaclan.bandcamp.com/album/sacramento",
+        "soundcloudUrl": "",
+        "artist": ""
+      }
+    ],
+    "liveSets": [
+      {
+        "id": "neurosonic",
+        "title": "Neurosonic",
+        "soundcloudUrl": "https://soundcloud.com/ragazzaclan/neurosonic"
+      },
+      {
+        "id": "scrolling",
+        "title": "Scrolling",
+        "soundcloudUrl": "https://soundcloud.com/ragazzaclan/scrolling"
+      },
+      {
+        "id": "sudora",
+        "title": "Sudora",
+        "soundcloudUrl": "https://soundcloud.com/ragazzaclan/sudora"
+      },
+      {
+        "id": "live-set-x-trullo-attack",
+        "title": "Specchio infranto",
+        "soundcloudUrl": "https://soundcloud.com/ragazzaclan/live-set-x-trullo-attack"
+      },
+      {
+        "id": "abbraccio-zerogravity-liveset",
+        "title": "Frattura_01",
+        "soundcloudUrl": "https://soundcloud.com/ragazzaclan/abbraccio-zerogravity"
+      }
+    ],
+    "radio": [
+      {
+        "id": "abbraccio-zerogravity",
+        "title": "",
+        "youtubeUrl": "https://www.youtube.com/live/4DRHQpjqIRA?is=XgLLgvglGbRsyj8Y"
+      }
+    ]
+  },
+  "backgroundMusic": {
+    "enabled": true,
+    "autoplay": true,
+    "volume": 0.3,
+    "tracks": [
+      {
+        "title": "Fosfeni",
+        "file": "assets/audio/fosfeni.mp3"
+      }
+    ]
+  },
+  "shortcuts": {
+    "residencies": "assets/images/cave-primitive/IMG_4624.jpg",
+    "sculptures": "assets/images/ragazzaclan/r0004767.jpg",
+    "performance": "assets/images/sacramento_performance/sac1.jpeg",
+    "music": "assets/images/ragazzaclan/dsc_0283.jpg",
+    "video": "assets/images/ragazzaclan/cordo.jpg",
+    "essay": "assets/images/scrittura/futuristica.jpeg"
+  },
+  "about": {
+    "sectionTitle": {
+      "it": "Info",
+      "en": "About"
+    },
+    "bio": {
+      "it": "Maurice Bellanova è un artista multidisciplinare, performer e produttore musicale. Possiede una laurea in Scienze e Tecniche Psicologiche e un master in Ceramica Contemporanea. La sua ricerca si articola attraverso un approccio interdisciplinare che spazia tra arti visive, scultura, sperimentazione sonora e pratiche performative, concentrandosi in particolare sulle relazioni tra corpo, materia, suono e spazio. È co-fondatore di Cave Primitive, un'iniziativa indipendente di ricerca e produzione culturale che integra residenze d'artista, progetti interdisciplinari e processi artistici sperimentali. Concepita come piattaforma di scambio, ricerca e produzione collettiva, Cave Primitive promuove pratiche artistiche che sfidano i confini disciplinari e i paradigmi espressivi consolidati. La sua ricerca scultorea e performativa è incentrata sull'esplorazione di configurazioni formali, processi materiali, gestualità e sistemi di rappresentazione simbolica. Attraverso l'impiego di materiali e linguaggi eterogenei, egli sviluppa strutture espressive in cui le dimensioni fisica, spaziale e acustica interagiscono, ridefinendosi reciprocamente in modo continuo. Il suo background in psicologia e ceramica costituisce un ulteriore ambito di indagine, che informa il suo studio sui fenomeni percettivi, sulle dinamiche comportamentali, sulla relazione tra soggetto e materia, nonché sui processi di costruzione simbolica. Parallelamente alla sua ricerca visiva e performativa, sviluppa Ragazzaclan, un progetto indipendente di musica e performance che si muove nell'ambito di sonorità ibride, decostruzione ritmica e sperimentazione elettronica. Il suo linguaggio sonoro è caratterizzato dall'intreccio di strutture ritmiche ossessive, tensioni tribali, interferenze di tipo 'glitch' e atmosfere ritualistiche. Attraverso la produzione musicale e le performance dal vivo, esplora le potenzialità del suono come medium percettivo e collettivo, riconfigurando lo spazio performativo e la pista da ballo come luoghi di interazione, espressione e sperimentazione. La sua pratica si colloca all'intersezione tra arte contemporanea, culture underground e ricerca interdisciplinare, mirando costantemente allo sviluppo di forme di espressione artistica ibride, radicali e in continua evoluzione.",
+      "en": "Maurice Bellanova is a multidisciplinary artist, performer and music producer. He holds a degree in Psychological Sciences and Techniques and a Master's degree in Contemporary Ceramics. His practice unfolds through an interdisciplinary investigation spanning visual arts, sculpture, sound experimentation and performative practices, with a particular focus on the relationships between body, matter, sound and space. He is co-founder of Cave Primitive, an independent cultural research and production initiative integrating artist residencies, interdisciplinary projects and experimental artistic processes. Conceived as a platform for exchange, research and collective production, Cave Primitive fosters artistic practices that challenge disciplinary boundaries and established expressive paradigms. His sculptural and performative research focuses on the exploration of formal configurations, material processes, gestures and systems of symbolic representation. Through the use of heterogeneous materials and languages, he develops expressive frameworks in which physical, spatial and acoustic dimensions interact and continuously redefine one another. His background in psychology and ceramics provides an additional field of inquiry, informing his investigation into perceptual phenomena, behavioural dynamics, the relationship between subject and matter, and processes of symbolic construction. Alongside his visual and performative research, he develops Ragazzaclan, an independent music and performance project operating within the realms of hybrid sound, rhythmic deconstruction and electronic experimentation. Its sonic language is characterised by the interplay of obsessive rhythmic structures, tribal tensions, glitch interference and ritualistic atmospheres. Through music production and live performances, investigates the potential of sound as a perceptual and collective medium, reconfiguring the performance space and the dancefloor as sites of interaction, expression and experimentation. His practice occupies an intersection between contemporary art, underground cultures and interdisciplinary research, continuously seeking to develop hybrid, radical and evolving forms of artistic expression."
+    },
+    "photo": "assets/images/ragazzaclan/3-copia.jpg",
+    "contact": {
+      "email": "ragazzaclan@gmail.com",
+      "instagram": "https://instagram.com/ragazzaclan",
+      "website": ""
+    }
+  },
+  "video": {
+    "sectionTitle": {
+      "it": "Video",
+      "en": "Video"
+    },
+    "sectionDescription": {
+      "it": "",
+      "en": ""
+    },
+    "items": [
+      {
+        "id": "rcyt",
+        "title": "2025\nSACRAMENTO @GarageNoord, Amsterdam",
+        "author": "",
+        "year": "",
+        "description": {
+          "it": "",
+          "en": ""
+        },
+        "url": "https://youtu.be/1Rqa9z8cxUs",
+        "image": "assets/images/ragazzaclan/7.jpeg"
+      },
+      {
+        "id": "cordo",
+        "title": "2024\nRAGAZZACLAN — a film by Gianluca Laneve",
+        "author": "",
+        "year": "",
+        "description": {
+          "it": "",
+          "en": ""
+        },
+        "url": "https://www.gianlucalaneve.com/projects/ragazzaclan",
+        "image": "assets/images/ragazzaclan/cordo.jpg"
+      }
+    ]
+  },
+  "essay": {
+    "sectionTitle": {
+      "it": "Saggio",
+      "en": "Essay"
+    },
+    "title": {
+      "it": "La comunicazione nell'era digitale",
+      "en": "Communication in the digital age"
+    },
+    "file": {
+    "it": "multimedia/La_comunicazione_nell_era_digitale_saggio.pdf",
+    "en": "multimedia/Communication_in_the_digital_age.pdf"
+  }
+  },
+  "theme": {
+    "colors": {
+      "bg": "#f8f5f0",
+      "bgCard": "#ffffff",
+      "text": "#1f1c18",
+      "textMuted": "#7a746d",
+      "accent": "#c9a84c"
+    },
+    "fontBody": "Source Sans 3",
+    "fontDisplay": "Cormorant Garamond"
+  }
+}
