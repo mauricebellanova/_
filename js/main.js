@@ -568,7 +568,7 @@
     if (social.instagram) links.innerHTML += `<a href="${esc(social.instagram)}" target="_blank" rel="noopener">Instagram</a>`;
     const contactEl = $('#footerContact');
     if (contactEl && social.email) {
-      contactEl.innerHTML = `<p class="footer__email">${lang === 'it' ? 'Contattami' : 'Contact me'}: <a href="mailto:${esc(social.email)}">${esc(social.email)}</a></p>`;
+      contactEl.innerHTML = `<p class="footer__email"><a href="mailto:${esc(social.email)}">${esc(social.email)}</a></p>`;
     }
   }
 
