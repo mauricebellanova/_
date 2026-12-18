@@ -658,6 +658,12 @@ button { cursor: pointer; border: none; background: none; color: inherit; font: 
   color: var(--text-muted);
   margin-bottom: 0.5rem;
 }
+.radio-url {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+}
+.radio-url:hover { opacity: 0.8; }
 .music-embed iframe {
   border-radius: 2px;
 }

@@ -66,6 +66,12 @@
           "en": "2023 Salotto Elettronico, Taranto\n2024 Ex Viri, Bari\n2024 Canti Magnetici, Taranto\n2024 Magica Mistica Musica, Reggio Calabria\n2024 Sottoculture, Bologna\n2024 Masseria Atipica, Bari\n2025 Cora Dance Festival, Taranto\n2025 Garage Noord, Amsterdam\n2026 Lamia Santolini, Brindisi"
         },
         "images": [
+          "assets/images/sacramento_performance/per2.jpeg",
+          "assets/images/sacramento_performance/per3.jpeg",
+          "assets/images/sacramento_performance/per4.jpeg",
+          "assets/images/sacramento_performance/per5.jpeg",
+          "assets/images/sacramento_performance/per.jpeg",
+          "assets/images/sacramento_performance/per1.jpeg",
           "assets/images/sacramento_performance/sac1.jpeg",
           "assets/images/sacramento_performance/sac2.jpeg",
           "assets/images/sacramento_performance/sac3.jpeg",
@@ -129,6 +135,10 @@
           "en": "Communal residency for contemporary art\n\n2021 Museo Carlo Zauli, Faenza\n2022 Fayda.exe., Milano\n2022 Cura Festival, Grottaglie\n2022 Jean Bender•Anna Gaïotti•William Nurdin, Tolosa\n<a href=\"https://youtu.be/Qz0r_qeKkSU\" target=\"blank\" class=\"colorbari\">2022 Per praticare il non utile, Bari</a>\n2023 Post South, Grottaglie\n2023 Sleep Concert, Grottaglie\n2023 Collective Funclub, Milano\n2024 Fantasmagoria Festival, Taranto\n2024 Canti Magnetici, Taranto\n2025 Fantasma festival, Taranto\n2026 Bise Noir, Ginevra\n<p class=\"testodestra\"><p class=\"testodestra\"><a href=\"https://www.instagram.com/caveprimitive\"‎ target=\"blank\" class=\"colorbari\">https://www.instagram.com/caveprimitive</a></p>"
         },
         "images": [
+          "assets/images/cave-primitive/cave9.jpeg",
+          "assets/images/cave-primitive/cave90.jpeg",
+          "assets/images/cave-primitive/cave91.jpeg",
+          "assets/images/cave-primitive/cave99.jpeg",
           "assets/images/cave-primitive/pr1.jpeg",
           "assets/images/cave-primitive/pr2.jpeg",
           "assets/images/cave-primitive/pr3.jpeg",
@@ -483,6 +493,11 @@
       }
     ],
     "radio": [
+      {
+        "id": "",
+        "title": "",
+        "soundcloudUrl": "https://soundcloud.com/rough-radio/abbraccio-zerogravity-w-1"
+      },
       {
         "id": "abbraccio-zerogravity",
         "title": "",
